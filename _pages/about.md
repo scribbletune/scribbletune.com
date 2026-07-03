@@ -4,38 +4,36 @@ title: About
 permalink: /about/
 ---
 
-Scribbletune is a Node.js module that helps you construct musical ideas with JavaScript String & Array functions and export them as MIDI files. You can also use Scribbletune in the browser with Tone.js or in your terminal with the built-in CLI!
+Scribbletune is a pattern-based music generation ecosystem built around a single idea: that musical ideas should be as easy to express as code. What started as a Node.js module has grown into a family of tools spanning VST3/AU plugins, Max for Live devices, Bitwig controller scripts, and browser-based apps — all sharing the same underlying pattern language.
 
-It is created with [@scribbletune/midi](https://github.com/scribbletune/midi) which is a modern rewrite of [jsmidgen](https://github.com/dingram/jsmidgen) for exporting MIDI files, [tone.js](https://github.com/Tonejs/Tone.js) for the webaudio API and [tonal](https://github.com/tonaljs/tonal) as a dev dependency for music theory (chords and scales) via [harmonics](https://github.com/scribbletune/harmonics) and a homegrown pattern language that helps you quickly put together musical ideas. It also consists of an API to help you put together a browser based music production application.
+### The ecosystem
 
-Scribbletune is a free and open source project created & maintained by [Walmik Deshpande](https://twitter.com/_walmik). It is currently in active development thanks to it's [awesome contributors](https://github.com/scribbletune/scribbletune/graphs/contributors). The logo for Scribbletune has been graciously contributed by [Zuur Willem](https://github.com/zuurw/Graphic-Design-).
+- **Scribbletune** — the Node.js/TypeScript library at the core. Construct musical ideas using JavaScript string and array functions, then export as MIDI or play back in the browser via Tone.js.
+- **Riff** — a pattern-based melody and chord generator, available as a VST3/AU plugin, a Max for Live device, and a Bitwig controller script.
+- **Drummer** — a drum pattern generator built on 260+ authentic patterns across 18+ genres, available as a VST3/AU plugin, a Max for Live device, and a Bitwig controller script.
+- **Johann** — a browser tool that visualises any scale or chord across a full guitar fretboard or piano keyboard.
+- **Patch Notation Tool** — a browser-based Eurorack and VCV Rack patch diagram editor using the official PATCH & TWEAK symbol library.
 
-Scribbletune was demo'd at JavaScript meetups before the lockdown. Here are some videos for posterity
+All tools are free. The plugins are closed-source; the library and controller scripts are open source.
 
-##### <a href="https://www.youtube.com/watch?v=G1bRi4El0iw">SF Node 2019 Aug 1</a>
+### Built on open source
 
-`GitHub HQ, San Francisco`
+Scribbletune is built on [tonal](https://github.com/tonaljs/tonal) for music theory, [Tone.js](https://github.com/Tonejs/Tone.js) for browser audio, and [@scribbletune/midi](https://github.com/scribbletune/midi) — a modern rewrite of [jsmidgen](https://github.com/dingram/jsmidgen) — for MIDI export. Thanks to all [contributors](https://github.com/scribbletune/scribbletune/graphs/contributors) who have helped shape the library, and to [Zuur Willem](https://github.com/zuurw/Graphic-Design-) for the Scribbletune logo.
 
-##### SF EMM 2019 July 10
+### About the author
 
-`SAE Expression College, San Francisco` No video :(
+Scribbletune is created and maintained by [Walmik Deshpande](https://github.com/walmik), a software engineer and music enthusiast based in the San Francisco Bay Area. The project grew out of a personal interest in finding more programmatic ways to approach music composition and production.
 
-##### <a href="https://www.youtube.com/watch?v=SySdchiCjsQ">JS.LA 2018 Apr 26</a>
+### Talks & presentations
 
-`Smarkets HQ, Los Angeles`
+Scribbletune was presented at several JavaScript meetups and conferences.
 
-##### <a href="https://www.youtube.com/watch?v=iwuZzp_ZnLo">SF Node 2017 Jan 5</a>
-
-`Github HQ, San Francisco`
-
-##### <a href="https://www.youtube.com/watch?v=52Z5cItzeB8">ForwardJS 2017 July 27</a>
-
-`ForwardJS, San Francisco`
-
-##### <a href="https://www.youtube.com/watch?v=u811SNidz5U">JS.CHI 2018 Sep 26</a>
-
-`Trading Technologies HQ, Chicago`
-
-##### <a href="https://www.youtube.com/watch?v=R7SzhvTQw7c">JS@PayPal 2016 Sep 23</a>
-
-`PayPal HQ, San Jose`
+| Event | Date | Venue |
+|-------|------|-------|
+| [SF Node](https://www.youtube.com/watch?v=G1bRi4El0iw) | Aug 2019 | GitHub HQ, San Francisco |
+| SF EMM | Jul 2019 | SAE Expression College, San Francisco |
+| [JS.LA](https://www.youtube.com/watch?v=SySdchiCjsQ) | Apr 2018 | Smarkets HQ, Los Angeles |
+| [JS.CHI](https://www.youtube.com/watch?v=u811SNidz5U) | Sep 2018 | Trading Technologies HQ, Chicago |
+| [ForwardJS](https://www.youtube.com/watch?v=52Z5cItzeB8) | Jul 2017 | San Francisco |
+| [SF Node](https://www.youtube.com/watch?v=iwuZzp_ZnLo) | Jan 2017 | GitHub HQ, San Francisco |
+| [JS@PayPal](https://www.youtube.com/watch?v=R7SzhvTQw7c) | Sep 2016 | PayPal HQ, San Jose |
