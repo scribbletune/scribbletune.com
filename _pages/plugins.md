@@ -417,6 +417,17 @@ permalink: /plugins/
   </div>
 </div>
 
+<div style="margin-top: 48px; padding: 28px 0; border-top: 1px solid #ddd;">
+  <h4 style="font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 700; margin-bottom: 8px;">Stay in the loop</h4>
+  <p style="margin-bottom: 16px; color: #ccc;">Get notified when new plugins or videos drop. No spam, just updates.</p>
+  <form id="signup-form" style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+    <input type="text" id="signup-name" placeholder="Your name" style="padding: 10px 14px; border: 1px solid #ccc; border-radius: 5px; font-size: 15px; flex: 1; min-width: 140px;">
+    <input type="email" id="signup-email" placeholder="Your email" style="padding: 10px 14px; border: 1px solid #ccc; border-radius: 5px; font-size: 15px; flex: 1; min-width: 180px;">
+    <button type="submit" class="download-btn" style="margin: 0; color: white;">Notify me</button>
+  </form>
+  <p id="signup-message" style="margin-top: 12px; display: none;"></p>
+</div>
+
 <script>
 function showTab(evt, tabName) {
   var i, tabcontent, tablinks;
@@ -468,6 +479,31 @@ document.addEventListener('DOMContentLoaded', function() {
 // Handle browser back/forward navigation
 window.addEventListener('hashchange', function() {
   loadTabFromHash();
+});
+
+document.getElementById('signup-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var name = document.getElementById('signup-name').value.trim();
+  var email = document.getElementById('signup-email').value.trim();
+  var msg = document.getElementById('signup-message');
+
+  if (!email) return;
+
+  fetch('https://script.google.com/macros/s/AKfycbypEbw7uremSUv4lmmOwZbfpbGFGJTbbzCuJTwkhmk6TvdIrBB1AS7fdC88WIf7cLQR/exec', {
+    method: 'POST',
+    body: JSON.stringify({ name: name, email: email })
+  })
+  .then(function() {
+    document.getElementById('signup-form').style.display = 'none';
+    msg.textContent = 'You\'re in! I\'ll let you know when something new drops.';
+    msg.style.display = 'block';
+    msg.style.color = '#ccc';
+  })
+  .catch(function() {
+    msg.textContent = 'Something went wrong. Please try again.';
+    msg.style.display = 'block';
+    msg.style.color = '#c00';
+  });
 });
 </script>
 </div>
