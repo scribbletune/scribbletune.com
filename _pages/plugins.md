@@ -217,7 +217,7 @@ permalink: /plugins/
   <p>Transform your music production workflow with Riff, a sophisticated Max for Live device that generates realistic drum sequences and melodic patterns. Built with TypeScript and optimized for professional music creation.</p>
 
   <div class="download-btns">
-    <a class="download-btn" href="https://drive.google.com/file/d/1GjoluU6yObhf_d-CvLnhKSYNNm108STW/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Riff Max for Live'})">Download Riff Max for Live</a>
+    <a class="download-btn" href="https://drive.google.com/file/d/1dSTIhe4Rmtj7csgCujMD18G9rYu7dhMX/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Riff Max for Live'})">Download Riff Max for Live</a>
   </div>
 
   <p>Works with Ableton Live 11 &amp; 12.</p>
