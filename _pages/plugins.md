@@ -167,7 +167,7 @@ permalink: /plugins/
   }
 </style>
 
-<div style="margin-bottom: 1.5rem;">Explore plugins, extensions, and tools that extend Scribbletune's concepts and pattern language into different music production environments.</div>
+<div style="margin-bottom: 1.5rem; font-size: 1.25rem;">Explore plugins, extensions, and tools that extend Scribbletune's concepts and pattern language into different music production environments.</div>
 
 <div class="plugins-layout">
   <div class="plugin-sidebar">
