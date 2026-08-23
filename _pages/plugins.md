@@ -172,21 +172,73 @@ permalink: /plugins/
 <div class="plugins-layout">
   <div class="plugin-sidebar">
     <nav class="plugin-nav">
-      <button class="tab-button active" onclick="showTab(event, 'riff-vst')">Riff VST3/AU Plugin</button>
+      <button class="tab-button active" onclick="showTab(event, 'thud-vst')">Thud VST3/AU/CLAP Plugin</button>
+      <button class="tab-button" onclick="showTab(event, 'growl-vst')">Growl VST3/AU/CLAP Plugin</button>
+      <button class="tab-button" onclick="showTab(event, 'riff-vst')">Riff VST3/AU Plugin</button>
       <button class="tab-button" onclick="showTab(event, 'riff-live')">Riff Max for Live</button>
       <button class="tab-button" onclick="showTab(event, 'riff-bitwig')">Riff for Bitwig</button>
       <button class="tab-button" onclick="showTab(event, 'drummer-vst')">Drummer VST3/AU Plugin</button>
       <button class="tab-button" onclick="showTab(event, 'drummer-live')">Drummer Max for Live</button>
       <button class="tab-button" onclick="showTab(event, 'drummer-bitwig')">Drummer for Bitwig</button>
-      <button class="tab-button" onclick="showTab(event, 'thud-vst')">Thud VST3/AU/CLAP Plugin</button>
-      <button class="tab-button" onclick="showTab(event, 'growl-vst')">Growl VST3/AU/CLAP Plugin</button>
       <button class="tab-button" onclick="showTab(event, 'pnt')">Patch Notation Tool</button>
       <button class="tab-button" onclick="showTab(event, 'johann')">Johann</button>
     </nav>
   </div>
   <div class="plugin-main">
 
-<div id="riff-vst" class="tab-content active">
+<div id="thud-vst" class="tab-content active">
+  <h4>Thud VST3/AU/CLAP Plugin v0.5.0</h4>
+
+  <p><strong>Thud</strong> is a kick synthesizer available as VST3 and CLAP on macOS and Windows, and Audio Unit on macOS.</p>
+
+  <div class="download-btns">
+    <a class="download-btn" href="https://drive.google.com/file/d/1eNKYNiqKjoFMiKBS4kJcbAUAvD7GA7c3/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Thud for Mac'})">Download Thud for Mac</a>
+    <a class="download-btn" href="https://drive.google.com/file/d/1iumw6iS_TvDSJCMHWpx6-iqoks7S-S4a/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Thud for Windows'})">Download Thud for Windows</a>
+  </div>
+
+  <img src="/images/thud.png" alt="Thud Kick Synthesizer">
+
+  <h4>Features</h4>
+
+  <ul>
+    <li>Four drawable envelopes — pitch, amp, noise, drive — sharing one editor</li>
+    <li>Log-domain pitch sweep, with note names on every node</li>
+    <li>Zoomable time axis, down to a fraction of the hit</li>
+    <li>Noise layer with independent high-pass and low-pass</li>
+    <li>Drive stage with four curves — Soft, Asym, Clip, Fold — oversampled 8×</li>
+    <li>12 factory presets, including hats, a snare and a tom</li>
+    <li>Save your own presets, with undo and redo</li>
+    <li>Resizable UI — drag the bottom-right corner to any size</li>
+  </ul>
+</div>
+
+<div id="growl-vst" class="tab-content">
+  <h4>Growl VST3/AU/CLAP Plugin v0.3.0</h4>
+
+  <p><strong>Growl</strong> is a bass synthesizer available as VST3 and CLAP on macOS and Windows, and Audio Unit on macOS.</p>
+
+  <div class="download-btns">
+    <a class="download-btn" href="https://drive.google.com/file/d/1hCqYpFSY9Yk_SNqfswRDW0DDvncsat7W/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Growl for Mac'})">Download Growl for Mac</a>
+    <a class="download-btn" href="https://drive.google.com/file/d/1swtJj8XhNXI51VWKSeJNkr_u7hG-HHN6/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Growl for Windows'})">Download Growl for Windows</a>
+  </div>
+
+  <img src="/images/growl.png" alt="Growl Bass Synthesizer">
+
+  <h4>Features</h4>
+
+  <ul>
+    <li>Hand-written through-zero band-limited sawtooth</li>
+    <li>Zero-delay-feedback ladder filter with saturation in the loop</li>
+    <li>Two pluck envelopes on the cutoff, with a blend control</li>
+    <li>Second oscillator as sub, layer or FM modulator — FM works even at zero level</li>
+    <li>Ratios snap to simple rationals, so the result stays pitched</li>
+    <li>Four drive curves — Soft, Asym, Clip, Fold</li>
+    <li>6 factory presets, plus save your own</li>
+    <li>Resizable UI — drag the bottom-right corner to any size</li>
+  </ul>
+</div>
+
+<div id="riff-vst" class="tab-content">
   <h4>Riff VST3/AU Plugin v0.9.1</h4>
 
   <p><strong>Riff</strong> is a VST3/AU plugin that brings Scribbletune's pattern-based music generation directly into your DAW. It's also available as an AU plugin and a standalone app for Mac OS and Windows.</p>
@@ -372,58 +424,6 @@ permalink: /plugins/
   </ul>
 </div>
 
-<div id="thud-vst" class="tab-content">
-  <h4>Thud VST3/AU/CLAP Plugin v0.5.0</h4>
-
-  <p><strong>Thud</strong> is a kick synthesizer available as VST3 and CLAP on macOS and Windows, and Audio Unit on macOS.</p>
-
-  <div class="download-btns">
-    <a class="download-btn" href="https://drive.google.com/file/d/1eNKYNiqKjoFMiKBS4kJcbAUAvD7GA7c3/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Thud for Mac'})">Download Thud for Mac</a>
-    <a class="download-btn" href="https://drive.google.com/file/d/1iumw6iS_TvDSJCMHWpx6-iqoks7S-S4a/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Thud for Windows'})">Download Thud for Windows</a>
-  </div>
-
-  <img src="/images/thud.png" alt="Thud Kick Synthesizer">
-
-  <h4>Features</h4>
-
-  <ul>
-    <li>Four drawable envelopes — pitch, amp, noise, drive — sharing one editor</li>
-    <li>Log-domain pitch sweep, with note names on every node</li>
-    <li>Zoomable time axis, down to a fraction of the hit</li>
-    <li>Noise layer with independent high-pass and low-pass</li>
-    <li>Drive stage with four curves — Soft, Asym, Clip, Fold — oversampled 8×</li>
-    <li>12 factory presets, including hats, a snare and a tom</li>
-    <li>Save your own presets, with undo and redo</li>
-    <li>Resizable UI — drag the bottom-right corner to any size</li>
-  </ul>
-</div>
-
-<div id="growl-vst" class="tab-content">
-  <h4>Growl VST3/AU/CLAP Plugin v0.3.0</h4>
-
-  <p><strong>Growl</strong> is a bass synthesizer available as VST3 and CLAP on macOS and Windows, and Audio Unit on macOS.</p>
-
-  <div class="download-btns">
-    <a class="download-btn" href="https://drive.google.com/file/d/1hCqYpFSY9Yk_SNqfswRDW0DDvncsat7W/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Growl for Mac'})">Download Growl for Mac</a>
-    <a class="download-btn" href="https://drive.google.com/file/d/1swtJj8XhNXI51VWKSeJNkr_u7hG-HHN6/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Growl for Windows'})">Download Growl for Windows</a>
-  </div>
-
-  <img src="/images/growl.png" alt="Growl Bass Synthesizer">
-
-  <h4>Features</h4>
-
-  <ul>
-    <li>Hand-written through-zero band-limited sawtooth</li>
-    <li>Zero-delay-feedback ladder filter with saturation in the loop</li>
-    <li>Two pluck envelopes on the cutoff, with a blend control</li>
-    <li>Second oscillator as sub, layer or FM modulator — FM works even at zero level</li>
-    <li>Ratios snap to simple rationals, so the result stays pitched</li>
-    <li>Four drive curves — Soft, Asym, Clip, Fold</li>
-    <li>6 factory presets, plus save your own</li>
-    <li>Resizable UI — drag the bottom-right corner to any size</li>
-  </ul>
-</div>
-
 <div id="pnt" class="tab-content">
   <h4>Patch Notation Tool</h4>
 
@@ -507,7 +507,7 @@ function showTab(evt, tabName) {
 
 function loadTabFromHash() {
   var hash = window.location.hash.substring(1);
-  var validTabs = ['riff-vst', 'riff-live', 'riff-bitwig', 'drummer-vst', 'drummer-live', 'drummer-bitwig', 'thud-vst', 'growl-vst', 'pnt', 'johann'];
+  var validTabs = ['thud-vst', 'growl-vst', 'riff-vst', 'riff-live', 'riff-bitwig', 'drummer-vst', 'drummer-live', 'drummer-bitwig', 'pnt', 'johann'];
 
   if (hash && validTabs.includes(hash)) {
     showTab(null, hash);
