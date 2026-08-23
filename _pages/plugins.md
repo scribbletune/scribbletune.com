@@ -342,8 +342,8 @@ permalink: /plugins/
   <p><strong>Drummer</strong> is a VST3/AU plugin that generates drum patterns using Scribbletune's pattern language and concepts. It's also available as an AU plugin and a standalone app for Mac OS and Windows.</p>
 
   <div class="download-btns">
-    <a class="download-btn" href="https://drive.google.com/file/d/1FknTYhUTATRqrbprQO7LwKLNtMSMNO1x/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Drummer for Mac'})">Download Drummer for Mac</a>
-    <a class="download-btn" href="https://drive.google.com/file/d/1iLJVHdXyFhUqYDjIGrtFlIJseSo17YKd/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Drummer for Windows'})">Download Drummer for Windows</a>
+    <a class="download-btn" href="https://drive.google.com/file/d/1vY3QALHcaKCD-RT8j9lt-IIOe-YVakSl/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Drummer for Mac'})">Download Drummer for Mac</a>
+    <a class="download-btn" href="https://drive.google.com/file/d/1G0rG3xPHkDTU9Qh4-Py8F26U5pFSFgTe/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Drummer for Windows'})">Download Drummer for Windows</a>
   </div>
 
   <p><strong>Windows download issue:</strong> If Windows Defender blocks the download due to the standalone exe, you can download <a class="inline-link" href="https://drive.google.com/file/d/1nDIMd1lkdk6Fa2m-T5Icrmul6Br5X7_b/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Drummer VST3 for Windows'})">VST3</a> or <a class="inline-link" href="https://drive.google.com/file/d/1huIBme_8a6th9Cv0GC1QoZUgI3XXotHQ/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Drummer Clap for Bitwig'})">Clap (for Bitwig)</a> separately.</p>
