@@ -227,13 +227,17 @@ permalink: /plugins/
   <h4>Features</h4>
 
   <ul>
-    <li>Hand-written through-zero band-limited sawtooth</li>
+    <li>Additive band-limited wavetable oscillator — every harmonic synthesised individually, so none of them can alias</li>
+    <li>Per-harmonic trim on H1 and H2 — pull the fundamental out from under your kick without a sidechain or a high-pass</li>
     <li>Zero-delay-feedback ladder filter with saturation in the loop</li>
     <li>Two pluck envelopes on the cutoff, with a blend control</li>
+    <li>Tempo sync on every envelope, from 1/64 to 1/2 — the filter sweep lands on the grid, not near it</li>
     <li>Second oscillator as sub, layer or FM modulator — FM works even at zero level</li>
     <li>Ratios snap to simple rationals, so the result stays pitched</li>
+    <li>Band-split saturation — drive the top end hard while the low end stays clean</li>
+    <li>Bake the crossover's phase into the wave instead of the signal — the bite without the group delay</li>
     <li>Four drive curves — Soft, Asym, Clip, Fold</li>
-    <li>6 factory presets, plus save your own</li>
+    <li>9 factory presets, plus save your own</li>
     <li>Resizable UI — drag the bottom-right corner to any size</li>
   </ul>
 </div>
