@@ -213,7 +213,7 @@ permalink: /plugins/
 </div>
 
 <div id="growl-vst" class="tab-content">
-  <h4>Growl VST3/AU/CLAP Plugin v0.3.0</h4>
+  <h4>Growl VST3/AU/CLAP Plugin v0.5.0</h4>
 
   <p><strong>Growl</strong> is a bass synthesizer available as VST3 and CLAP on macOS and Windows, and Audio Unit on macOS.</p>
 
