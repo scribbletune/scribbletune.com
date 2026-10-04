@@ -28,12 +28,12 @@ Scribbletune is created and maintained by [Walmik Deshpande](https://github.com/
 
 Scribbletune was presented at several JavaScript meetups and conferences.
 
-| Event | Date | Venue |
-|-------|------|-------|
-| [SF Node](https://www.youtube.com/watch?v=G1bRi4El0iw) | Aug 2019 | GitHub HQ, San Francisco |
-| SF EMM | Jul 2019 | SAE Expression College, San Francisco |
-| [JS.LA](https://www.youtube.com/watch?v=SySdchiCjsQ) | Apr 2018 | Smarkets HQ, Los Angeles |
-| [JS.CHI](https://www.youtube.com/watch?v=u811SNidz5U) | Sep 2018 | Trading Technologies HQ, Chicago |
-| [ForwardJS](https://www.youtube.com/watch?v=52Z5cItzeB8) | Jul 2017 | San Francisco |
-| [SF Node](https://www.youtube.com/watch?v=iwuZzp_ZnLo) | Jan 2017 | GitHub HQ, San Francisco |
-| [JS@PayPal](https://www.youtube.com/watch?v=R7SzhvTQw7c) | Sep 2016 | PayPal HQ, San Jose |
+| Event                                                    | Date     | Venue                                 |
+| -------------------------------------------------------- | -------- | ------------------------------------- |
+| [SF Node](https://www.youtube.com/watch?v=Qbvkm-HsOLk)   | Aug 2019 | GitHub HQ, San Francisco              |
+| SF EMM                                                   | Jul 2019 | SAE Expression College, San Francisco |
+| [JS.LA](https://www.youtube.com/watch?v=SySdchiCjsQ)     | Apr 2018 | Smarkets HQ, Los Angeles              |
+| [JS.CHI](https://www.youtube.com/watch?v=u811SNidz5U)    | Sep 2018 | Trading Technologies HQ, Chicago      |
+| [ForwardJS](https://www.youtube.com/watch?v=52Z5cItzeB8) | Jul 2017 | San Francisco                         |
+| [SF Node](https://www.youtube.com/watch?v=iwuZzp_ZnLo)   | Jan 2017 | GitHub HQ, San Francisco              |
+| [JS@PayPal](https://www.youtube.com/watch?v=R7SzhvTQw7c) | Sep 2016 | PayPal HQ, San Jose                   |
