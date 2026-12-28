@@ -69,3 +69,7 @@ No test suite. This is a static documentation site.
 - Audio demos depend on `sounds/piano/` WAV files being served correctly — do not move them.
 - GitHub Pages serves from the `master` branch root; `_site/` is not committed.
 - `CNAME` must stay as-is (`scribbletune.com`) — deleting it breaks the custom domain.
+
+## Writing style
+
+- Never use the em dash (U+2014, or `&mdash;`) in site copy, docs, or commit messages. Use a colon, comma, semicolon, parentheses, or a plain hyphen, whichever fits the context.

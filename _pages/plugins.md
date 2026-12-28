@@ -231,14 +231,14 @@ permalink: /plugins/
   <h4>Features</h4>
 
   <ul>
-    <li>Four drawable envelopes — pitch, amp, noise, drive — sharing one editor</li>
+    <li>Four drawable envelopes (pitch, amp, noise, drive) sharing one editor</li>
     <li>Log-domain pitch sweep, with note names on every node</li>
     <li>Zoomable time axis, down to a fraction of the hit</li>
     <li>Noise layer with independent high-pass and low-pass</li>
-    <li>Drive stage with four curves — Soft, Asym, Clip, Fold — oversampled 8×</li>
+    <li>Drive stage with four curves (Soft, Asym, Clip, Fold), oversampled 8×</li>
     <li>12 factory presets, including hats, a snare and a tom</li>
     <li>Save your own presets, with undo and redo</li>
-    <li>Resizable UI — drag the bottom-right corner to any size</li>
+    <li>Resizable UI: drag the bottom-right corner to any size</li>
   </ul>
 </div>
 
@@ -257,18 +257,18 @@ permalink: /plugins/
   <h4>Features</h4>
 
   <ul>
-    <li>Additive band-limited wavetable oscillator — every harmonic synthesised individually, so none of them can alias</li>
-    <li>Per-harmonic trim on H1 and H2 — pull the fundamental out from under your kick without a sidechain or a high-pass</li>
+    <li>Additive band-limited wavetable oscillator: every harmonic synthesised individually, so none of them can alias</li>
+    <li>Per-harmonic trim on H1 and H2: pull the fundamental out from under your kick without a sidechain or a high-pass</li>
     <li>Zero-delay-feedback ladder filter with saturation in the loop</li>
     <li>Two pluck envelopes on the cutoff, with a blend control</li>
-    <li>Tempo sync on every envelope, from 1/64 to 1/2 — the filter sweep lands on the grid, not near it</li>
-    <li>Second oscillator as sub, layer or FM modulator — FM works even at zero level</li>
+    <li>Tempo sync on every envelope, from 1/64 to 1/2; the filter sweep lands on the grid, not near it</li>
+    <li>Second oscillator as sub, layer or FM modulator; FM works even at zero level</li>
     <li>Ratios snap to simple rationals, so the result stays pitched</li>
-    <li>Band-split saturation — drive the top end hard while the low end stays clean</li>
-    <li>Bake the crossover's phase into the wave instead of the signal — the bite without the group delay</li>
-    <li>Four drive curves — Soft, Asym, Clip, Fold</li>
+    <li>Band-split saturation: drive the top end hard while the low end stays clean</li>
+    <li>Bake the crossover's phase into the wave instead of the signal: the bite without the group delay</li>
+    <li>Four drive curves: Soft, Asym, Clip, Fold</li>
     <li>9 factory presets, plus save your own</li>
-    <li>Resizable UI — drag the bottom-right corner to any size</li>
+    <li>Resizable UI: drag the bottom-right corner to any size</li>
   </ul>
 </div>
 
@@ -487,7 +487,7 @@ permalink: /plugins/
 <div id="johann" class="tab-content">
   <h4>Johann</h4>
 
-  <p><strong>Johann</strong> is a browser-based tool built with Scribbletune that visualises any scale or chord across an entire guitar fretboard or piano keyboard — so you can see exactly where every note sits and use it as a reference chart while you practice.</p>
+  <p><strong>Johann</strong> is a browser-based tool built with Scribbletune that visualises any scale or chord across an entire guitar fretboard or piano keyboard, so you can see exactly where every note sits and use it as a reference chart while you practice.</p>
 
   <div class="download-btns">
     <a class="download-btn" href="https://johann.scribbletune.com/" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Johann'})">Open Johann</a>
