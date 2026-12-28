@@ -172,7 +172,8 @@ permalink: /plugins/
 <div class="plugins-layout">
   <div class="plugin-sidebar">
     <nav class="plugin-nav">
-      <button class="tab-button active" onclick="showTab(event, 'thud-vst')">Thud VST3/AU/CLAP Plugin</button>
+      <button class="tab-button active" onclick="showTab(event, 'tone-vst')">Tone VST3/AU/CLAP Plugin</button>
+      <button class="tab-button" onclick="showTab(event, 'thud-vst')">Thud VST3/AU/CLAP Plugin</button>
       <button class="tab-button" onclick="showTab(event, 'growl-vst')">Growl VST3/AU/CLAP Plugin</button>
       <button class="tab-button" onclick="showTab(event, 'riff-vst')">Riff VST3/AU Plugin</button>
       <button class="tab-button" onclick="showTab(event, 'riff-live')">Riff Max for Live</button>
@@ -186,7 +187,36 @@ permalink: /plugins/
   </div>
   <div class="plugin-main">
 
-<div id="thud-vst" class="tab-content active">
+<div id="tone-vst" class="tab-content active">
+  <h4>Tone VST3/AU/CLAP Plugin v0.5.0</h4>
+
+  <p><strong>Tone</strong> is a stepped parametric EQ with built-in saturation, available as VST3 and CLAP on macOS and Windows, and Audio Unit on macOS.</p>
+
+  <div class="download-btns">
+    <a class="download-btn" href="https://drive.google.com/file/d/1hS2XjSPGzG7e98uQjZv_yvQgVW6Y_Yye/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Tone for Mac'})">Download Tone for Mac</a>
+    <a class="download-btn" href="https://drive.google.com/file/d/1rzQzjoFnor3X_PZw88-gPyhgdfokjMHy/view?usp=sharing" onclick="gtag('event', 'download_click', {transport_type: 'beacon', file_name: 'Tone for Windows'})">Download Tone for Windows</a>
+  </div>
+
+  <img src="/images/tone.png" alt="Tone Stepped Parametric EQ">
+
+  <h4>Features</h4>
+
+  <ul>
+    <li>Six bands plus high-pass and low-pass filters, with up to 18 dB of boost or cut per band</li>
+    <li>Stepped frequencies and Qs, like a hardware EQ: quick to dial in, easy to recall</li>
+    <li>31 third-octave frequency steps on every band, from 20 Hz to 20 kHz</li>
+    <li>Band 1 switches to a low shelf and band 6 to a high shelf</li>
+    <li>Saturation that follows your EQ: only the frequencies you boost get driven, and the rest stays clean</li>
+    <li>Four saturation curves: Soft, Asym, Clip, Fold</li>
+    <li>True response curve: the display shows what the filters are actually doing, not an approximation</li>
+    <li>Live spectrum analyser showing your signal before and after the EQ</li>
+    <li>Zero latency</li>
+    <li>81 factory presets in 10 categories, from kicks and bass to vocals and mastering, plus save your own</li>
+    <li>Resizable UI: drag the bottom-right corner to any size</li>
+  </ul>
+</div>
+
+<div id="thud-vst" class="tab-content">
   <h4>Thud VST3/AU/CLAP Plugin v0.5.0</h4>
 
   <p><strong>Thud</strong> is a kick synthesizer available as VST3 and CLAP on macOS and Windows, and Audio Unit on macOS.</p>
@@ -511,7 +541,7 @@ function showTab(evt, tabName) {
 
 function loadTabFromHash() {
   var hash = window.location.hash.substring(1);
-  var validTabs = ['thud-vst', 'growl-vst', 'riff-vst', 'riff-live', 'riff-bitwig', 'drummer-vst', 'drummer-live', 'drummer-bitwig', 'pnt', 'johann'];
+  var validTabs = ['tone-vst', 'thud-vst', 'growl-vst', 'riff-vst', 'riff-live', 'riff-bitwig', 'drummer-vst', 'drummer-live', 'drummer-bitwig', 'pnt', 'johann'];
 
   if (hash && validTabs.includes(hash)) {
     showTab(null, hash);
